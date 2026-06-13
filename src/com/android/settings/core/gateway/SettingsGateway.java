@@ -207,6 +207,11 @@ import com.android.settings.sound.MediaControlsSettings;
 import com.android.settings.sound.VolumeSteps;
 import com.android.settings.supervision.SupervisionDashboardFragment;
 import com.android.settings.support.SupportDashboardActivity;
+import com.android.settings.custom.spoofing.GameSpoofing;
+import com.android.settings.custom.spoofing.PlayIntegrityFix;
+import com.android.settings.custom.spoofing.SpoofSettings;
+import com.android.settings.custom.spoofing.TrickyStore;
+import com.android.settings.custom.spoofing.TrickyStoreAppSettings;
 import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
@@ -361,6 +366,11 @@ public class SettingsGateway {
             WifiInfo.class.getName(),
             MainClear.class.getName(),
             MainClearConfirm.class.getName(),
+            SpoofSettings.class.getName(),
+            PlayIntegrityFix.class.getName(),
+            TrickyStore.class.getName(),
+            TrickyStoreAppSettings.class.getName(),
+            GameSpoofing.class.getName(),
             ResetDashboardFragment.class.getName(),
             NightDisplaySettings.class.getName(),
             ManageDomainUrls.class.getName(),
