@@ -621,6 +621,10 @@
     <string name="shade_scrim_alpha_title">Notification shade scrim opacity</string>
     <string name="shade_scrim_alpha_summary">Adjust the scrim opacity behind the notification shade</string>
 
+    <!-- Single Tone QS -->
+    <string name="qs_single_tone_title">Single Tone QS</string>
+    <string name="qs_single_tone_summary">Hide notification scrim for unified Quick Settings appearance</string>
+
     <!-- QS Battery estimates -->
     <string name="qs_show_battery_estimate_title">Battery estimates</string>
     <string name="qs_show_battery_estimate_summary_on">Show battery estimates in QS</string>
@@ -773,6 +777,11 @@
     <string name="ui_night_mode_dim_wall_amount_title">Dim amount</string>
     <string name="ui_night_light_dim_wall_summary">Dim the wallpaper when using night light</string>
 
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Pitch black</string>
+    <string name="berry_black_theme_purpose" translatable="false">Whether the pitch black theme is enabled</string>
+    <string name="berry_black_theme_summary">Pitch black background for dark theme</string>
+
     <!-- Notifications while screen on -->
     <string name="notification_sound_vib_screen_on_title">Screen-On Notifications</string>
     <string name="notification_sound_vib_screen_on_summary">Allow sound and vibration alerts when the screen is on</string>
@@ -798,9 +807,6 @@
     <string name="ltpo_features_title">Enable LTPO features</string>
     <string name="ltpo_features_summary">Enables device-specific adaptive idle and frame rate features for improving efficiency</string>
 
-    <!-- Keybox Data -->
-    <string name="keybox_data_title">Select keybox XML to spoof</string>
-    <string name="keybox_data_summary">Select keybox XML used for key attestation spoofing for all apps system wide. Click the delete button in order to reset the keybox data values used by the system.</string>
 
     <!-- Charging sounds / vibration -->
     <string name="charging_sounds">Charging sounds</string>

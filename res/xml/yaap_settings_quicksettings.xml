@@ -37,6 +37,13 @@
         settings:interval="1"
         settings:showSign="true" />
 
+    <!-- Single Tone QS -->
+    <com.yasp.settings.preferences.SystemSettingSwitchPreference
+        android:key="single_qs_tone_enabled"
+        android:title="@string/qs_single_tone_title"
+        android:summary="@string/qs_single_tone_summary"
+        android:defaultValue="false" />
+
     <com.yasp.settings.preferences.CustomSeekBarPreference
         android:key="shade_scrim_alpha"
         android:title="@string/shade_scrim_alpha_title"
