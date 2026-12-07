@@ -38,10 +38,13 @@
         android:title="@string/transport_selector_title"
         android:defaultValue="0" />
 
-    <!-- Spoofing toggle -->
-    <com.yasp.settings.preferences.OverlaySwitchPreference
-        android:key="android.yaap.certifiedprops.overlay"
-        android:title="@string/cert_overlay_title"
-        android:summary="@string/cert_overlay_summary" />
+
+    <!-- Spoofing -->
+    <Preference
+        android:key="spoof_settings"
+        android:title="@string/spoof_settings_title"
+        android:summary="@string/spoofing_category_summary"
+        android:icon="@drawable/ic_spoof_settings"
+        android:fragment="com.android.settings.custom.spoofing.SpoofSettings" />
 
 </PreferenceScreen>
