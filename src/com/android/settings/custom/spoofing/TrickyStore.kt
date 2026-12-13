@@ -28,7 +28,6 @@ import kotlinx.coroutines.withContext
 
 class TrickyStore : SettingsPreferenceFragment() {
 
-    private var rkpController: DuckRkpPreferenceController? = null
 
     private val keyboxPicker = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
@@ -87,7 +86,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         addPreferencesFromResource(R.xml.tricky_store)
-        rkpController = DuckRkpPreferenceController(this) { refreshStatus() }.also { it.start() }
         findPreference<Preference>("ts_import_keybox")?.isEnabled =
             UserHandle.myUserId() == UserHandle.USER_SYSTEM
 
@@ -130,7 +128,7 @@ class TrickyStore : SettingsPreferenceFragment() {
     private fun refreshStatus() {
         val keyboxExists = !Settings.Secure.getString(
             requireContext().contentResolver, KEYBOX_KEY
-        ).isNullOrEmpty() || rkpController?.hasKeybox == true
+        ).isNullOrEmpty()
 
         val targetContent = Settings.Secure.getString(requireContext().contentResolver, TARGET_KEY)
         val targetCount = if (!targetContent.isNullOrEmpty()) {
@@ -139,7 +137,6 @@ class TrickyStore : SettingsPreferenceFragment() {
 
         findPreference<Preference>("ts_import_keybox")?.summary =
             when {
-                rkpController?.hasGeneratedKeybox == true -> getString(R.string.ts_rkp_keybox_stored)
                 keyboxExists -> getString(R.string.ts_keybox_installed)
                 else -> getString(R.string.ts_no_keybox)
             }
